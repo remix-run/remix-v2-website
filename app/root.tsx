@@ -6,7 +6,6 @@ import {
   Outlet,
   Scripts,
   ScrollRestoration,
-  useLoaderData,
   useMatches,
   useRouteError,
   data,
@@ -38,9 +37,6 @@ export async function loader({ request }: LoaderFunctionArgs) {
   return data({
     host: url.host,
     siteUrl,
-    noIndex:
-      url.pathname === "/docs/en/v1/api/remix" ||
-      url.pathname === "/docs/en/v1/api/conventions",
   });
 }
 
@@ -87,7 +83,6 @@ interface DocumentProps {
   title?: string;
   forceDark?: boolean;
   darkBg?: string;
-  noIndex: boolean;
   children: React.ReactNode;
 }
 
@@ -96,7 +91,6 @@ function Document({
   title,
   forceDark,
   darkBg,
-  noIndex,
 }: DocumentProps) {
   let colorScheme = useColorScheme();
   let matches = useMatches();
@@ -121,7 +115,8 @@ function Document({
           name="viewport"
           content="width=device-width,initial-scale=1,viewport-fit=cover"
         />
-        {noIndex && <meta name="robots" content="noindex" />}
+        <meta name="robots" content="noindex, nofollow" />
+        <meta name="googlebot" content="noindex, nofollow" />
         <Links />
         <Meta />
         {title && <title data-title-override="">{title}</title>}
@@ -146,7 +141,6 @@ function Document({
 
 export default function App() {
   let matches = useMatches();
-  let { noIndex } = useLoaderData<typeof loader>();
   let forceDark = matches.some(({ handle }) => {
     if (handle && typeof handle === "object" && "forceDark" in handle) {
       return handle.forceDark;
@@ -155,7 +149,7 @@ export default function App() {
   });
 
   return (
-    <Document noIndex={noIndex} forceDark={forceDark}>
+    <Document forceDark={forceDark}>
       <Outlet />
       <img
         src={iconsHref}
@@ -178,12 +172,7 @@ export function ErrorBoundary() {
 
   if (isRouteErrorResponse(error)) {
     return (
-      <Document
-        noIndex
-        title={error.statusText}
-        forceDark
-        darkBg="bg-blue-brand"
-      >
+      <Document title={error.statusText} forceDark darkBg="bg-blue-brand">
         <div className="flex flex-1 flex-col justify-center text-white">
           <div className="text-center leading-none">
             <h1 className="font-mono text-[25vw]">{error.status}</h1>
@@ -200,7 +189,7 @@ export function ErrorBoundary() {
   }
 
   return (
-    <Document noIndex title="Error" forceDark darkBg="bg-red-brand">
+    <Document title="Error" forceDark darkBg="bg-red-brand">
       <div className="flex flex-1 flex-col justify-center text-white">
         <div className="text-center leading-none">
           <h1 className="text-[25vw]">Error</h1>

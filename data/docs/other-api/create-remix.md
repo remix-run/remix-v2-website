@@ -4,7 +4,7 @@ title: "create-remix (CLI)"
 
 # `create-remix`
 
-<docs-warning>Just getting started with Remix? The latest version of [Remix is now React Router v7][remix-now-react-router]. If you want to use the latest framework features, you should use the [`create-react-router` CLI to start a new project][create-react-router].</docs-warning>
+<docs-warning>Remix v2 is end-of-life. If you're upgrading a Remix v2 app or want its direct successor, [Remix v2 evolved into React Router v7][remix-now-react-router] — use the [`create-react-router` CLI to start a new project][create-react-router]. If you're looking for the new Remix 3, visit [remix.run](https://remix.run).</docs-warning>
 
 The `create-remix` CLI will create a new Remix project. Without passing arguments, this command will launch an interactive CLI to configure the new project and set it up in a given directory.
 

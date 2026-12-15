@@ -5,7 +5,7 @@ description: The quickest way to get rocking and rolling with Remix
 
 # Templates and Stacks
 
-<docs-warning>Just getting started with Remix? The latest version of [Remix is now React Router v7][remix-now-react-router]. If you want to use the latest framework features, you should create your project using a [React Router template][react-router-templates].</docs-warning>
+<docs-warning>Remix v2 is end-of-life. If you're upgrading a Remix v2 app or want its direct successor, [Remix v2 evolved into React Router v7][remix-now-react-router] — create your project using a [React Router template][react-router-templates]. If you're looking for the new Remix 3, visit [remix.run](https://remix.run).</docs-warning>
 
 When using [`create-remix`][create_remix] to generate a new project, you can choose a Template or a Stack to quickly get up and running. Templates are minimal starting points to get you up and running. "Stacks" are templates that are more-complete and closer to production-ready architectures (potentially including aspects such as testing, database, CI, and deployment configurations).
 

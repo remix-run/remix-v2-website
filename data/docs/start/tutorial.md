@@ -5,7 +5,7 @@ order: 2
 
 # Remix Tutorial
 
-<docs-warning>Just getting started with Remix? The latest version of [Remix is now React Router v7][remix-now-react-router]. If you want to use the latest framework features, you can follow the same [tutorial from the React Router docs][react-router-tutorial].</docs-warning>
+<docs-warning>Remix v2 is end-of-life. If you're upgrading a Remix v2 app or want its direct successor, [Remix v2 evolved into React Router v7][remix-now-react-router] — you can follow the same [tutorial from the React Router docs][react-router-tutorial]. If you're looking for the new Remix 3, visit [remix.run](https://remix.run).</docs-warning>
 
 We'll be building a small, but feature-rich app that lets you keep track of your contacts. There's no database or other "production ready" things, so we can stay focused on Remix. We expect it to take about 30 m if you're following along, otherwise it's a quick read.
 
