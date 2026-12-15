@@ -8,7 +8,7 @@ hidden: true
 
 # Remix Docs
 
-<docs-warning>Just getting started with Remix? The latest version of [Remix is now React Router v7][remix-now-react-router]. If you want to use the latest framework features, you should use the [React Router docs to get started][react-router-get-started].</docs-warning>
+<docs-warning>Remix v2 is end-of-life. If you're upgrading a Remix v2 app or want its direct successor, [Remix v2 evolved into React Router v7][remix-now-react-router] — use the [React Router docs to get started][react-router-get-started]. If you're looking for the new Remix 3, visit [remix.run](https://remix.run).</docs-warning>
 
 ```shellscript nonumber
 npx create-remix@latest

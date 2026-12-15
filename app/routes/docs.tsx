@@ -314,10 +314,15 @@ function VersionWarningDesktop() {
 function ReactRouterV7Message() {
   return (
     <>
-      React Router v7 has been released.{" "}
+      Remix v2 is end-of-life. Its direct successor is{" "}
       <a href="https://reactrouter.com/home" className="underline">
-        View the docs
+        React Router v7
       </a>
+      . Looking for the new Remix 3? Visit{" "}
+      <a href="https://remix.run" className="underline">
+        remix.run
+      </a>
+      .
     </>
   );
 }

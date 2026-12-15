@@ -45,18 +45,16 @@ export function meta({ loaderData, matches }: Route.MetaArgs) {
   let { doc } = loaderData;
 
   return getMeta({
-    title: `${doc.attrs.title} | Remix`,
+    title: `${doc.attrs.title} | Remix v2 (EOL)`,
     // TODO: add a description
     // let description: 'some description';
     siteUrl,
     image: ogImageUrl,
     additionalMeta: [
       { name: "og:type", content: "article" },
-      { name: "og:site_name", content: "Remix" },
+      { name: "og:site_name", content: "Remix v2 (Archived)" },
       { name: "docsearch:language", content: "en" },
       { name: "docsearch:version", content: "main" },
-      { name: "robots", content: "index,follow" },
-      { name: "googlebot", content: "index,follow" },
     ],
   });
 }
