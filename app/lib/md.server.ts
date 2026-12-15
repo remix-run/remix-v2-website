@@ -198,7 +198,7 @@ export async function loadPlugins() {
                 type: "element",
                 tagName: "span",
                 properties: {
-                  className: "codeblock-line",
+                  className: ["codeblock-line"],
                   dataHighlight: highlightLine ? "true" : undefined,
                   dataLineNumber: usesLineNumbers ? lineNumber : undefined,
                   dataAdd: isDiff ? addLine : undefined,
@@ -228,7 +228,7 @@ export async function loadPlugins() {
             ],
           };
 
-          let data = node.data ?? {};
+          let data = (node.data ?? {}) as Record<string, unknown>;
           (node as any).type = "element";
           (node as any).tagName = "div";
           let properties =

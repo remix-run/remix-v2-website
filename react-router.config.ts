@@ -42,7 +42,7 @@ export default {
       ];
       return paths.filter((p) => !skipPaths.includes(p));
     },
-    unstable_concurrency: 4, // 1:23s, 2:15s, 4:9s, 8:8s
+    concurrency: 4, // 1:23s, 2:15s, 4:9s, 8:8s
   },
 } satisfies Config;
 

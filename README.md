@@ -14,7 +14,7 @@ If you want to make a contribution
 Install dependencies
 
 ```sh
-npm i
+pnpm install
 ```
 
 ## Local Development
@@ -22,7 +22,7 @@ npm i
 Now you should be good to go:
 
 ```sh
-npm run dev
+pnpm dev
 ```
 
 ## Preview
@@ -30,8 +30,8 @@ npm run dev
 To preview the pre-rendered production build locally:
 
 ```sh
-npm run build
-npm run start
+pnpm build
+pnpm start
 ```
 
 ## Deployment

@@ -1,10 +1,9 @@
 import { createPortal } from "react-dom";
-import type { DocSearchProps } from "@docsearch/react";
-import { useDocSearchKeyboardEvents } from "@docsearch/react/dist/esm/useDocSearchKeyboardEvents";
+import { useDocSearchKeyboardEvents, type DocSearchProps } from "@docsearch/react";
 import "@docsearch/css/dist/style.css";
 import "~/styles/docsearch.css";
 import { useHydrated } from "./primitives/utils";
-import { Suspense, lazy, useCallback, useState } from "react";
+import { Suspense, lazy, useCallback, useRef, useState } from "react";
 
 const OriginalDocSearch = lazy(() =>
   import("@docsearch/react").then((module) => ({
@@ -55,6 +54,7 @@ export function DocSearch() {
  */
 export function DocSearchModal() {
   const [isOpen, setIsOpen] = useState(false);
+  const searchButtonRef = useRef<HTMLButtonElement>(null);
 
   const onOpen = useCallback(() => {
     setIsOpen(true);
@@ -68,6 +68,7 @@ export function DocSearchModal() {
     isOpen,
     onOpen,
     onClose,
+    searchButtonRef,
   });
 
   if (isOpen) {

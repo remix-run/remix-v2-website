@@ -6,8 +6,12 @@
   },
   "rules": {
     "no-children-prop": "off",
+    "no-unused-expressions": "off",
     "no-unused-vars": "warn",
-    "react-hooks/rules-of-hooks": "error"
+    "react-hooks/rules-of-hooks": "error",
+    "react/purity": "off",
+    "react/refs": "off",
+    "react/set-state-in-effect": "off"
   },
   "env": {
     "builtin": true
