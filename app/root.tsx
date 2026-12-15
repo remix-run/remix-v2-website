@@ -86,12 +86,7 @@ interface DocumentProps {
   children: React.ReactNode;
 }
 
-function Document({
-  children,
-  title,
-  forceDark,
-  darkBg,
-}: DocumentProps) {
+function Document({ children, title, forceDark, darkBg }: DocumentProps) {
   let colorScheme = useColorScheme();
   let matches = useMatches();
   let isDocsPage = !!matches.find((match) =>
